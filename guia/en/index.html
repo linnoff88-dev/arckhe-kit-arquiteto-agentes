@@ -2,6 +2,7 @@
 
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Agent Architect Kit — your agent’s specification on one page</title>
@@ -11,13 +12,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -46,7 +47,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -75,7 +76,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -91,9 +92,9 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🏗️</span> Agent Architect Kit</a>
 <span class="sep">|</span>
@@ -109,7 +110,7 @@
 <a class="sec" href="#exemplos">Examples</a>
 <a class="sec" href="#roadmap">Roadmap</a>
 <button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/kit-arquiteto-agentes" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-kit-arquiteto-agentes" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -130,7 +131,7 @@
 <section id="oque"><div class="wrap">
 <span class="chip">What it is</span>
 <h2>The course method, ready to reuse for each process</h2>
-<p class="sub">The course <a href="https://linnoff88-dev.github.io/arckhe-/" rel="noopener" target="_blank">AI Work Architect</a> teaches you to redesign a process so humans direct and agents execute. The kit is the reusable part: the seven artifacts produced by the course, as forms that generate the specification automatically.</p>
+<p class="sub">The course <a href="https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/" rel="noopener" target="_blank">AI Work Architect</a> teaches you to redesign a process so humans direct and agents execute. The kit is the reusable part: the seven artifacts produced by the course, as forms that generate the specification automatically.</p>
 <div class="grid g3">
 <div class="card"><h3>🧩 Seven blocks, one page</h3><p>Process and outcome, six-link map, long-horizon request, orchestration chain, context inventory, quality checklist, and permissions matrix. Once you fill them in, the specification is assembled.</p></div>
 <div class="card"><h3>🔎 Gaps detected right away</h3><p>The kit points out what’s missing before you hand it off: an outcome written as “spreadsheet sent,” with no approval point; permission with no owner; a loose matrix; context stuck in someone’s head.</p></div>
@@ -163,9 +164,9 @@
 <p class="sub">Nothing to install. For the simulated rehearsal, any AI chat that accepts long text (ChatGPT, Claude, Copilot).</p>
 <div class="grid g3">
 <div class="card"><h3>Current browser</h3><p>Chrome, Edge, Firefox, or Safari. It works on mobile, but the tables are easier to use on a computer.</p><pre><span class="c"># open the app</span>
-<span class="s">https://linnoff88-dev.github.io/arckhe-/</span></pre></div>
+<span class="s">https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/</span></pre></div>
 <div class="card"><h3>A selected process</h3><p>A process that repeats every week, involves more than one person, and whose errors cost money or customers. If you’re unsure, take lesson 1 of the course.</p><pre><span class="c"># the course, if you want the complete method</span>
-<span class="s">https://linnoff88-dev.github.io/arckhe-/</span></pre></div>
+<span class="s">https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/</span></pre></div>
 <div class="card"><h3>Fictional data for the test</h3><p>The specification contains no customer data. The battery case uses made-up names and values: chat is a service outside the company.</p><pre><span class="c"># example case</span>
 Cliente Ferragens Sol, sem compra há 120 dias,
 último produto: 40 sacos de cimento em maio</pre></div>
@@ -178,7 +179,7 @@ Cliente Ferragens Sol, sem compra há 120 dias,
 <div class="step"><div class="b">1</div><div>
 <h3>Open the kit and load the example for your area</h3>
 <p>The “load example by area” selector fills in the seven blocks with a complete case: sales (customer reactivation), healthcare (appointment confirmations and insurance claim denials), accounting (document collection and compliance obligations), or law (deadline tracking). When you load one, the “area” is marked, and the kit points out its specific gaps, such as patient data being out of reach in healthcare or a court deadline that always requires a human in law. Read the generated specification, then “reset” and select your area.</p>
-<pre><span class="k">abrir</span> <span class="s">https://linnoff88-dev.github.io/arckhe-/</span>  <span class="c"># → load an example by area → read the specification → clear it → area: yours</span></pre>
+<pre><span class="k">abrir</span> <span class="s">https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/</span>  <span class="c"># → load an example by area → read the specification → clear it → area: yours</span></pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Blocks 1 and 2: process, result, and the six links</h3>
@@ -239,8 +240,8 @@ enviar · com aprovaçêo · dono: vendedor da regiêo</pre>
 <footer>
 <div class="wrap">
 <div class="pill">HTML</div><div class="pill">CSS</div><div class="pill">JavaScript with no dependencies</div>
-<p style="margin-top:18px">Agent Architect Kit · derived from the course <a href="https://linnoff88-dev.github.io/arckhe-/">AI Work Architect</a> ·
-      <a href="https://github.com/linnoff88-dev/kit-arquiteto-agentes">linnoff88-dev/kit-arquiteto-agentes</a> ·
+<p style="margin-top:18px">Agent Architect Kit · derived from the course <a href="https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/">AI Work Architect</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-kit-arquiteto-agentes">linnoff88-dev/kit-arquiteto-agentes</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
