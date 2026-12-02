@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Seven fill-in templates that turn into a **one-page AI agent specification**, plus a simulated rehearsal prompt to test the specification in an AI chat before building anything. A working kit derived from the course [AI Work Architect](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) (ARCKHÉ AI PRO).
+Seven fill-in templates that turn into a **one-page AI agent specification**, plus a simulated rehearsal prompt to test the specification in an AI chat before building anything. A working kit derived from the course [AI Work Architect](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) (ARCKHÉ AI).
 
 ## 📖 User Guide
 

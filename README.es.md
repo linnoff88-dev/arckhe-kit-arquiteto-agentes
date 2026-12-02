@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Siete plantillas rellenables que se convierten en la **especificación de un agente de IA en una página**, más el prompt de ensayo simulado para probar la especificación en un chat de IA antes de construir nada. Kit de trabajo derivado del curso [Arquitecto de Trabajo con IA](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) (ARCKHÉ AI PRO).
+Siete plantillas rellenables que se convierten en la **especificación de un agente de IA en una página**, más el prompt de ensayo simulado para probar la especificación en un chat de IA antes de construir nada. Kit de trabajo derivado del curso [Arquitecto de Trabajo con IA](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) (ARCKHÉ AI).
 
 ## 📖 Guía de uso
 
