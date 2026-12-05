@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Seven fill-in templates that turn into a **one-page AI agent specification**, plus a simulated rehearsal prompt to test the specification in an AI chat before building anything. A working kit derived from the course [AI Work Architect](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) (ARCKHÉ AI).
+Seven fill-in templates that turn into a **one-page AI agent specification**, plus a simulated rehearsal prompt to test the specification in an AI chat before building anything. A working kit derived from the course [AI Work Architect](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) (ARCKHÉ AI).
 
 ## 📖 User Guide
 
@@ -10,7 +10,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 
 ## Use
 
-App: **https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/** (single page, no installation, everything is saved in your browser).
+App: **https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/** (single page, no installation, everything is saved in your browser).
 
 The seven blocks:
 
@@ -24,7 +24,7 @@ The seven blocks:
 
 Presets by field ("load example by field" button): **sales** (customer reactivation), **healthcare** (appointment confirmations and insurance claim denials), **accounting** (document and obligation collection), and **law** (deadline tracking). When loaded, the field is marked and the kit points out its specific gaps: patient data outside the scope in healthcare, "the person who enters it doesn't approve it" in accounting, deadlines always requiring a human in law.
 
-Professional workbooks that use these presets: [healthcare](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) · [accounting and finance](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) · [law](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/).
+Professional workbooks that use these presets: [healthcare](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) · [accounting and finance](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) · [law](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/).
 
 Outputs: one-page specification (copy, print/PDF, download `.md`), list of detected gaps, simulated rehearsal prompt, export/import `.json`.
 

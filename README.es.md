@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Siete plantillas rellenables que se convierten en la **especificación de un agente de IA en una página**, más el prompt de ensayo simulado para probar la especificación en un chat de IA antes de construir nada. Kit de trabajo derivado del curso [Arquitecto de Trabajo con IA](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) (ARCKHÉ AI).
+Siete plantillas rellenables que se convierten en la **especificación de un agente de IA en una página**, más el prompt de ensayo simulado para probar la especificación en un chat de IA antes de construir nada. Kit de trabajo derivado del curso [Arquitecto de Trabajo con IA](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) (ARCKHÉ AI).
 
 ## 📖 Guía de uso
 
@@ -10,7 +10,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 ## Usar
 
-App: **https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/** (página única, sin instalación, todo se guarda en tu navegador).
+App: **https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/** (página única, sin instalación, todo se guarda en tu navegador).
 
 Los siete bloques:
 
@@ -24,7 +24,7 @@ Los siete bloques:
 
 Presets por área (botón «cargar ejemplo por área»): **ventas** (reactivación de clientes), **salud** (confirmación de consultas y denegaciones de cobertura), **contable** (solicitud de documentos y obligaciones) y **abogacía** (control de plazos). Al cargar, el área queda marcada y el kit empieza a señalar sus brechas específicas: datos de pacientes fuera de alcance en salud, «quien registra no aprueba» en contabilidad, plazos que siempre requieren llamar a una persona en abogacía.
 
-Cuadernos profesionales que usan estos presets: [salud](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) · [contable y financiero](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/) · [abogacía](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arckhe-/).
+Cuadernos profesionales que usan estos presets: [salud](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) · [contable y financiero](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) · [abogacía](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/).
 
 Resultados: especificación en una página (copiar, imprimir/PDF, descargar `.md`), lista de brechas detectadas, prompt de ensayo simulado, exportar/importar `.json`.
 

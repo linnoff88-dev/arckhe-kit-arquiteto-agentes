@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Sete modelos preenchíveis que viram a **especificação de um agente de IA numa página**, mais o prompt de ensaio simulado para testar a especificação num chat de IA antes de qualquer construção. Kit de trabalho derivado do curso [Arquiteto de Trabalho com IA](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/pffia/) (ARCKHÉ AI).
+Sete modelos preenchíveis que viram a **especificação de um agente de IA numa página**, mais o prompt de ensaio simulado para testar a especificação num chat de IA antes de qualquer construção. Kit de trabalho derivado do curso [Arquiteto de Trabalho com IA](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) (ARCKHÉ AI).
 
 ## 📖 Guia de uso
 
@@ -24,7 +24,7 @@ Os sete blocos:
 
 Presets por área (botão "carregar exemplo por área"): **vendas** (reativação de clientes), **saúde** (confirmação de consultas e glosas de convênio), **contábil** (cobrança de documentos e obrigações) e **advocacia** (controle de prazos). Ao carregar, a área fica marcada e o kit passa a apontar lacunas específicas dela: dado de paciente fora do alcance na saúde, "quem lança não aprova" no contábil, prazo sempre chamando humano na advocacia.
 
-Cadernos de profissão que usam esses presets: [saúde](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arquiteto-agentes-saude/) · [contábil e financeiro](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arquiteto-agentes-contabil/) · [advocacia](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/arquiteto-agentes-advocacia/).
+Cadernos de profissão que usam esses presets: [saúde](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) · [contábil e financeiro](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/) · [advocacia](https://linnoff88-dev.github.io/arckhe-kit-arquiteto-agentes/).
 
 Saídas: especificação em uma página (copiar, imprimir/PDF, baixar `.md`), lista de lacunas detectadas, prompt de ensaio simulado, exportar/importar `.json`.
 
